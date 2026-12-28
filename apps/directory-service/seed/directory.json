@@ -1,0 +1,10 @@
+[
+  { "scenario_id": "shadow-over-miskatonic", "title": "Уоррен, Элайджа (профессор)", "summary": "Особняк на Исттауне. Вдова — Маргарет Уоррен.", "location_id": "warren_house", "search_keys": ["Уоррен", "Элайджа", "профессор", "вдова"], "organization": null },
+  { "scenario_id": "shadow-over-miskatonic", "title": "Армитедж, Генри (доктор)", "summary": "Хранитель библиотеки Орна.", "location_id": "library_orna", "search_keys": ["Армитедж", "Генри", "доктор", "библиотекарь"], "organization": null },
+  { "scenario_id": "shadow-over-miskatonic", "title": "Аркхем Адвертайзер", "summary": "Городская газета. Редакция на Даунтауне.", "location_id": "arkham_advertiser", "search_keys": ["Аркхем Адвертайзер", "газета", "редакция"], "organization": "Аркхем Адвертайзер" },
+  { "scenario_id": "shadow-over-miskatonic", "title": "Университет Мискатоник", "summary": "Кафедра археологии.", "location_id": "miskatonic_university", "search_keys": ["Университет", "Мискатоник", "кафедра", "археология"], "organization": "Университет Мискатоник" },
+  { "scenario_id": "shadow-over-miskatonic", "title": "Портовое управление", "summary": "Доки Аркхема.", "location_id": "docks", "search_keys": ["Доки", "порт", "груз", "управление"], "organization": "Портовое управление" },
+  { "scenario_id": "shadow-over-miskatonic", "title": "Саутсайд", "summary": "Квартал трущоб.", "location_id": "southside", "search_keys": ["Саутсайд", "трущобы", "квартал"], "organization": null },
+  { "scenario_id": "shadow-over-miskatonic", "title": "Старое кладбище", "summary": "Городское кладбище.", "location_id": "graveyard", "search_keys": ["Кладбище", "могила", "старое"], "organization": null },
+  { "scenario_id": "shadow-over-miskatonic", "title": "Библиотека Орна", "summary": "Главная библиотека города.", "location_id": "library_orna", "search_keys": ["Библиотека", "Орн", "Орна", "кабинет"], "organization": "Библиотека Орна" }
+]

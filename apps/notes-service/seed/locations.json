@@ -1,0 +1,66 @@
+[
+  {
+    "type": "location",
+    "scenario_id": "shadow-over-miskatonic",
+    "owner_id": "system",
+    "title": "Библиотека Орна",
+    "body_markdown": "Главная библиотека Аркхема. Здесь работал профессор Уоррен. Хранитель — доктор Генри Армитедж. Если вы здесь, у вас есть возможность **бесплатно** заглянуть в кабинет Армитеджа в ту же фазу.",
+    "metadata": { "location_id": "library_orna", "special": "opens_armitage_office" }
+  },
+  {
+    "type": "location",
+    "scenario_id": "shadow-over-miskatonic",
+    "owner_id": "system",
+    "title": "Кабинет Армитеджа",
+    "body_markdown": "Кабинет хранителя библиотеки. На столе — бумаги профессора. Среди них вы находите **фрагмент дневника** с описанием раскопок и странных находок. Вы получаете улику: `diary_fragment`.",
+    "metadata": { "location_id": "armitage_office", "special": "free_after_library", "flag": "diary_fragment" }
+  },
+  {
+    "type": "location",
+    "scenario_id": "shadow-over-miskatonic",
+    "owner_id": "system",
+    "title": "Дом Уорренов",
+    "body_markdown": "Особняк на Исттауне. Вдова профессора, Маргарет Уоррен, встречает вас настороженно. Она передаёт вам **письмо из экспедиции** — последнее, что пришло от мужа. Вы получаете улику: `expedition_letter`.",
+    "metadata": { "location_id": "warren_house", "flag": "expedition_letter" }
+  },
+  {
+    "type": "location",
+    "scenario_id": "shadow-over-miskatonic",
+    "owner_id": "system",
+    "title": "Университет Мискатоник",
+    "body_markdown": "Кафедра археологии. Коллеги профессора говорят неохотно, но один из них называет имя **доктора Генри Армитеджа** — хранителя библиотеки Орна. Вы получаете улику: `colleague_name`.",
+    "metadata": { "location_id": "miskatonic_university", "flag": "colleague_name" }
+  },
+  {
+    "type": "location",
+    "scenario_id": "shadow-over-miskatonic",
+    "owner_id": "system",
+    "title": "Редакция «Аркхем Адвертайзер»",
+    "body_markdown": "В архиве газеты вы находите заметку о раскопках в долине Мискатоника. Журналист упоминает о **странных огнях** над холмами. Вы получаете улику: `newspaper_clue`.",
+    "metadata": { "location_id": "arkham_advertiser", "flag": "newspaper_clue" }
+  },
+  {
+    "type": "location",
+    "scenario_id": "shadow-over-miskatonic",
+    "owner_id": "system",
+    "title": "Доки",
+    "body_markdown": "Портовое управление. Вы находите **список груза**, отправленного в долину Мискатоника: инструменты, консервы, странные ящики с маркировкой «не открывать». Вы получаете улику: `cargo_manifest`.",
+    "metadata": { "location_id": "docks", "flag": "cargo_manifest" }
+  },
+  {
+    "type": "location",
+    "scenario_id": "shadow-over-miskatonic",
+    "owner_id": "system",
+    "title": "Саутсайд",
+    "body_markdown": "Трущобы. Старый свидетель рассказывает, что видел, как люди профессора несли что-то к **старому кладбищу**. Вы получаете улику: `witness_testimony`.",
+    "metadata": { "location_id": "southside", "flag": "witness_testimony" }
+  },
+  {
+    "type": "location",
+    "scenario_id": "shadow-over-miskatonic",
+    "owner_id": "system",
+    "title": "Кладбище",
+    "body_markdown": "Старое кладбище. Одна из могил выглядит свежей, хотя ей не должно быть и года. Надпись стёрта. Вы получаете улику: `strange_grave`.",
+    "metadata": { "location_id": "graveyard", "flag": "strange_grave" }
+  }
+]

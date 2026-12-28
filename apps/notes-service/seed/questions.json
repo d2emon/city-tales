@@ -1,0 +1,97 @@
+[
+  {
+    "type": "question",
+    "scenario_id": "shadow-over-miskatonic",
+    "owner_id": "system",
+    "title": "Кто обратился к детективу?",
+    "body_markdown": "Выберите один вариант.",
+    "metadata": {
+      "question_id": "q1",
+      "options": [
+        { "id": "A", "text": "Шериф" },
+        { "id": "B", "text": "Вдова профессора Уоррена" },
+        { "id": "C", "text": "Доктор Армитедж" },
+        { "id": "D", "text": "Редактор газеты" }
+      ],
+      "correct_option": "B",
+      "weight": 2,
+      "order": 1
+    }
+  },
+  {
+    "type": "question",
+    "scenario_id": "shadow-over-miskatonic",
+    "owner_id": "system",
+    "title": "Где работал профессор Уоррен?",
+    "body_markdown": "Выберите один вариант.",
+    "metadata": {
+      "question_id": "q2",
+      "options": [
+        { "id": "A", "text": "В университете Мискатоник" },
+        { "id": "B", "text": "В библиотеке Орна" },
+        { "id": "C", "text": "В редакции газеты" },
+        { "id": "D", "text": "В доках" }
+      ],
+      "correct_option": "B",
+      "weight": 2,
+      "order": 2
+    }
+  },
+  {
+    "type": "question",
+    "scenario_id": "shadow-over-miskatonic",
+    "owner_id": "system",
+    "title": "Что нашли в кабинете Армитеджа?",
+    "body_markdown": "Выберите один вариант.",
+    "metadata": {
+      "question_id": "q3",
+      "options": [
+        { "id": "A", "text": "Карту" },
+        { "id": "B", "text": "Фрагмент дневника" },
+        { "id": "C", "text": "Письмо" },
+        { "id": "D", "text": "Ключ" }
+      ],
+      "correct_option": "B",
+      "weight": 3,
+      "order": 3
+    }
+  },
+  {
+    "type": "question",
+    "scenario_id": "shadow-over-miskatonic",
+    "owner_id": "system",
+    "title": "Кто был коллегой профессора?",
+    "body_markdown": "Выберите один вариант.",
+    "metadata": {
+      "question_id": "q4",
+      "options": [
+        { "id": "A", "text": "Доктор Генри Армитедж" },
+        { "id": "B", "text": "Шериф" },
+        { "id": "C", "text": "Вдова" },
+        { "id": "D", "text": "Редактор" }
+      ],
+      "correct_option": "A",
+      "weight": 2,
+      "order": 4
+    }
+  },
+  {
+    "type": "question",
+    "scenario_id": "shadow-over-miskatonic",
+    "owner_id": "system",
+    "title": "Где видели странные огни?",
+    "body_markdown": "Выберите один вариант.",
+    "metadata": {
+      "question_id": "q5",
+      "options": [
+        { "id": "A", "text": "В доках" },
+        { "id": "B", "text": "На кладбище" },
+        { "id": "C", "text": "Над долиной Мискатоника" },
+        { "id": "D", "text": "В университете" }
+      ],
+      "correct_option": "C",
+      "weight": 3,
+      "order": 5
+    }
+  }
+]
