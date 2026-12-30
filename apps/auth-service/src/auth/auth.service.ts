@@ -9,6 +9,8 @@ import { User } from './user.entity';
 export interface RegisterDto { email: string; password: string; }
 export interface LoginDto { email: string; password: string; }
 
+const SALT_ROUNDS = 10;
+
 @Injectable()
 export class AuthService {
   constructor(
@@ -16,8 +18,25 @@ export class AuthService {
     private readonly jwt: JwtService,
   ) {}
 
-  async register(_dto: RegisterDto): Promise<{ id: string; email: string }> {
-    throw new Error('not implemented');
+  async register(dto: RegisterDto): Promise<{ id: string; email: string }> {
+    const existing = await this.users.findOne({ where: { email: dto.email } });
+    if (existing) {
+      throw new ConflictException('Email already registered');
+    }
+
+    const passwordHash = await bcrypt.hash(dto.password, SALT_ROUNDS)
+    const user = await this.users.save(
+      this.users.create({
+        email: dto.email,
+        passwordHash,
+        roles: [],
+      }),
+    )
+
+    return {
+      id: user.id,
+      email: user.email,
+    };
   }
 
   async login(_dto: LoginDto): Promise<{ access_token: string }> {
