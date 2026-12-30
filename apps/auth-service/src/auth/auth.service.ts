@@ -29,7 +29,7 @@ export class AuthService {
       this.users.create({
         email: dto.email,
         passwordHash,
-        roles: [],
+        roles: ['player'],
       }),
     )
 
@@ -39,7 +39,22 @@ export class AuthService {
     };
   }
 
-  async login(_dto: LoginDto): Promise<{ access_token: string }> {
-    throw new Error('not implemented');
+  async login(dto: LoginDto): Promise<{ access_token: string }> {
+    const user = await this.users.findOne({ where: { email: dto.email } });
+    if (!user) {
+      throw new UnauthorizedException('Invalid credentials');
+    }
+
+    const isPasswordValid = await bcrypt.compare(dto.password, user.passwordHash);
+    if (!isPasswordValid) {
+      throw new UnauthorizedException('Invalid credentials');
+    }
+
+    const access_token = this.jwt.sign({
+      sub: user.id,
+      email: user.email,
+      roles: user.roles,
+    });
+    return { access_token };
   }
 }
